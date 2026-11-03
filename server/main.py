@@ -1,11 +1,11 @@
 # Set ollama api key to access web search and fetch tools
-import os
+# import os
 
-with open("private/apikey.txt", "r") as f:
-    key = f.read()
+# with open("private/apikey.txt", "r") as f:
+#     key = f.read()
 
-os.environ["OLLAMA_API_KEY"] = key
-print(os.getenv("OLLAMA_API_KEY"))
+# os.environ["OLLAMA_API_KEY"] = key
+# print(os.getenv("OLLAMA_API_KEY"))
 
 
 from _chat import LM
